@@ -44,11 +44,11 @@
 - Dankook University IRDM Lab (Undergraduate Research Intern) | 2025.10 ~ present
   - [IRDM Lab 바로가기 🔗](https://dku-irdm.github.io/)
  
-<h2>📄 Papers & Posters </h2>
+<h2>📄 Papers & Posters</h2>
 
 - **Wanggyu Yoon**, Jinseok Seol. "Noise Filtering for Parametric RAG via Latent Distribution Alignment." KCC 2026.
   - [[paper]](https://drive.google.com/file/d/1KubjcY8Fv7zAsQpPu45KQ0d8q2oA5IvG/view?usp=sharing)[[code]](https://github.com/yoonwanggyu/PRAG_LDA)
-- **Wanggyu Yoon**, Hyunhee Lim, Miseong Lee. "Estimating Evaluator-Specific Preference Leakage in LLM-as-a-Judge with Korean Synthetic Data." KDISS 2026.   
+- **Wanggyu Yoon**, Hyunhee Lim, Miseong Lee. "Estimating Evaluator-Specific Preference Leakage in LLM-as-a-Judge with Korean Synthetic Data." KDISS 2026 Fall (Poster).
   - [[poster]](https://drive.google.com/file/d/17cVcYRcuhY1nxFXu40Nx6HPxyF5z6J8p/view?usp=sharing)[[code]](https://github.com/yoonwanggyu/korean-preference-leakage)
 
 <h2>🌱 Community Experience </h2>
