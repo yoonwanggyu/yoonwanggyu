@@ -48,7 +48,7 @@
 
 - **Wanggyu Yoon**, Jinseok Seol. "Noise Filtering for Parametric RAG via Latent Distribution Alignment." KCC 2026.
   - [[paper]](https://drive.google.com/file/d/1KubjcY8Fv7zAsQpPu45KQ0d8q2oA5IvG/view?usp=sharing)[[code]](https://github.com/yoonwanggyu/PRAG_LDA)
-- **Wanggyu Yoon**, Hyunhee Lim, Miseong Lee. "Estimating Evaluator-Specific Preference Leakage in LLM-as-a-Judge with Korean Synthetic Data." KDISS 2026 Fall (Poster).
+- **Wanggyu Yoon**, Hyunhee Lim, Miseong Lee. "Estimating Judge-Specific Preference Leakage in LLM-as-a-Judge with Korean Synthetic Data" KDISS 2026 Fall (Poster).
   - [[poster]](https://drive.google.com/file/d/17cVcYRcuhY1nxFXu40Nx6HPxyF5z6J8p/view?usp=sharing)[[code]](https://github.com/yoonwanggyu/korean-preference-leakage)
 
 <h2>🌱 Community Experience </h2>
@@ -60,9 +60,10 @@
 
 <h2>🏆 Competition Experience</h2>
 
+- 2026년 SW중심대학사업단 캡스톤 페스티벌 | **🥉 우수상 수상** | 2026.11.27
 - 제10회 미래에셋증권 AI Festival | 2026.08 ~ 09
 - 제9회 미래에셋증권 AI Festival | 2025.06 ~ 07
-- 제6회 KB국민은행 Future Finance AI Challenge | **🥈 최우수상(KB 국민은행상) 수상** | 2024.07 ~ 08
+- 제6회 KB국민은행 Future Finance AI Challenge | **🥈 최우수상(KB 국민은행상) 수상** | 2024.08.27
 - 제6회 교육 공공데이터 활용 경진대회 | 본선 진출 | 2024.04 ~ 07
 
 
