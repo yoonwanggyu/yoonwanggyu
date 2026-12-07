@@ -47,9 +47,9 @@
 <h2>📄 Papers & Posters</h2>
 
 - **Wanggyu Yoon**, Jinseok Seol. "Noise Filtering for Parametric RAG via Latent Distribution Alignment." KCC 2026.
-  - [[paper]](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929844)[[code]](https://github.com/yoonwanggyu/PRAG_LDA)
+  - [[paper]](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929844) · [[code]](https://github.com/yoonwanggyu/PRAG_LDA)
 - **Wanggyu Yoon**, Hyunhee Lim, Miseong Lee. "Estimating Judge-Specific Preference Leakage in LLM-as-a-Judge with Korean Synthetic Data" KDISS 2026 Fall (Poster).
-  - [[poster]](https://drive.google.com/file/d/17cVcYRcuhY1nxFXu40Nx6HPxyF5z6J8p/view?usp=sharing)[[code]](https://github.com/yoonwanggyu/korean-preference-leakage)
+  - [[poster]](https://drive.google.com/file/d/17cVcYRcuhY1nxFXu40Nx6HPxyF5z6J8p/view?usp=sharing) · [[code]](https://github.com/yoonwanggyu/korean-preference-leakage)
 
 <h2>🌱 Community Experience </h2>
 
