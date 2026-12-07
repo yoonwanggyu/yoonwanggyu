@@ -69,6 +69,12 @@
 
 <h2>📝 Project Experience</h2>
 
+- **NAVER BLOG MCP (개인 토이 프로젝트 · 실운영)**
+  - 기간 : 2026.11 ~ 현재
+  - 역할 : 기획·아키텍처 설계·구현·운영 전 과정 AI 코딩 에이전트로 작업
+  - 내용 : 사진·영상과 웹·유튜브 자료를 분석해 Claude↔Gemini 협업으로 초안을 작성·임시저장하는 멀티 에이전트 MCP 서버
+  - GitHub : [NAVER BLOG MCP 레포 바로가기 🔗](https://github.com/yoonwanggyu/naverblog-mcp) · [운영 블로그 🔗](https://blog.naver.com/wangseong230518)
+
 - **금융야호!**
   - 기간 : 2026.08 ~ 09
   - 역할 : 의도 검증·조건 교정 노드, 조회 계획·의존성 스케줄러 노드, NL2SQL 로직 구현
